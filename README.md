@@ -86,6 +86,8 @@
 <br>
 
 ## How to run
+**Tested environment:** Python 3.13 with the exact library versions in `requirements.txt` (tested December 2026). Easiest option: run it in Google Colab — no setup needed.
+
 - **Fastest:** click the **Open in Colab** badge above, then *Runtime → Run all*. No setup needed.
 - **Locally:**
   ```bash
