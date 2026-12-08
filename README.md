@@ -6,6 +6,14 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI/blob/main/Optimizing_Marketing_Campaigns_for_Enhanced_ROI_A_Data_Driven_Approach.ipynb)
 
+## Key findings
+- **2,240 customers, 15% responded** to the last campaign.
+- **Prediction:** the models reach 85–87% accuracy (Random Forest 86.6%). They catch only about 30% of the customers who actually respond, so the next step is better recall.
+- **Top drivers of response:** how recently the customer bought, their income, spending on wine and meat, and whether they accepted campaign 5.
+- **Channels:** the best customer segments (Champions, Loyal) buy mostly in store and online. Catalog performs weakly across segments.
+- **Bundles:** meat and wine buyers overlap strongly, so cross-selling them is an easy win.
+
+
 
 ## About
 
