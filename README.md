@@ -47,15 +47,15 @@
 <br>
 
 ## Project Images
-![Graph 1](https://github.com/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI/blob/main/%20Predicted%20response%20by%20customer%20segment.png) 
+![Graph 1](Predicted%20response%20by%20customer%20segment.png) 
 <br>
 <br>
 <br>
-![Graph 2](https://github.com/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI/blob/main/Channel%20performance%20by%20customer%20segment.png)
+![Graph 2](Channel%20performance%20by%20customer%20segment.png)
 <br>
 <br>
 <br>
-![Graph 3](https://github.com/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI/blob/main/Ferature%20importance%20for%20campaign%20success.png)
+![Graph 3](Feature%20importance%20for%20campaign%20success.png)
 <br>
 <br>
 <br>
@@ -77,3 +77,12 @@
 
 <br>
 
+## How to run
+- **Fastest:** click the **Open in Colab** badge above, then *Runtime → Run all*. No setup needed.
+- **Locally:**
+  ```bash
+  git clone https://github.com/Qamar247/NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI.git
+  cd NovaTerra-Optimizing-Marketing-Campaigns-for-Enhanced-ROI
+  pip install -r requirements.txt
+  jupyter notebook "Optimizing_Marketing_Campaigns_for_Enhanced_ROI_A_Data_Driven_Approach.ipynb"
+  ```
